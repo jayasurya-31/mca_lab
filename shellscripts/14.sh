@@ -1,0 +1,6 @@
+for file in *
+do
+  if [ -f "$file" ] && [ -r "$file" ] && [ -w "$file" ] && [ -x "$file" ]; then
+    ls -l "$file"
+  fi
+done

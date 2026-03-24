@@ -1,0 +1,6 @@
+body {
+
+  background: radial-gradient(ellipse farthest-corner at center, red, yellow 50%, green);
+  height: 60vh;
+}
+

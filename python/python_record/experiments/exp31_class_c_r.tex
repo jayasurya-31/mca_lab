@@ -1,0 +1,51 @@
+\renewcommand{\probTitle}{Shape area calculation and comparison}  %#EDIT2024
+\renewcommand{\probDate}{07-11-2025}  %#EDIT2024
+
+\setlength{\headheight}{14.49998pt}
+\refstepcounter{chapter}
+\chapter*{Problem \thechapter. \probTitle{}}
+\addchaptertoc{\probTitle}{\probDate}
+
+\phantomsection % Create an anchor for the hyperlink
+
+
+
+\begin{center}
+	\begin{tabular}{l r}
+		Date Performed: & \probDate \\ 
+	\end{tabular}
+\end{center}
+\setlength\parindent{0pt}
+
+\textbf{Problem Statement} : Write a program that allows the user to input details for geometric shapes(Circle and Rectangle),their areas, and compares the area of two shapes to determine which one is smaller.The program 
+should adhere to the following speicifications:\newline 1.Base Class:\\Shape:Contains an attribute fillColor.\\2.Derived Classes: Attributes: rad(radius).\\Methods:\\area():
+Calculates the area using pi*radius*radius.\\It: Compares the area of the current circle with another shape.\\Rectangle:
+\\Attributes:l(length),b(breadth).
+Methods:
+area():Calculates the area using length*breadth \\%#EDIT2024
+
+
+\textbf{Algorithm} \\
+\newpage %#EDIT2024 - if required additional space for algorithm
+
+\textbf{Source Code} \\
+\lstinputlisting{experiments/code/exp31_class_c_r.py} %#EDIT2024
+
+
+\textbf{TestLog} \\
+%#EDIT2024
+
+\begin{table}[ht]
+    \centering
+    \begin{tabular}{|p{2cm}|p{5cm}|p{5cm}|p{2.5cm}|} \hline 
+        \rowcolor{lightgray}
+         TestCase ID&  Input&  Expected Output&  Obtained Expected Output(Yes/No) ?\\ \hline 
+         101& 2000 & Yes & Yes \\ \hline 
+         102& 2020 & Yes & Yes \\ \hline 
+         103& 2025 & No & Yes \\ \hline
+         104& 2100 & No & Yes \\ \hline
+    \end{tabular}
+    \caption{TestLog}
+    \label{tab:{\probTitle}_label}
+\end{table}
+\textbf{Result}\newline The progarm is successfully executed and passed all test cases. %#EDIT2024

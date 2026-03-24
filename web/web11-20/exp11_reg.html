@@ -1,0 +1,240 @@
+<!--9/10/2025  experiment no:11 Student Registration Form Validation using Javascript-->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="styles/5_reg_styles.css">
+        <title>Student Registration Form</title>
+        <style>
+            span{
+                color:red;
+            }
+        </style>
+        <script>
+function validate() {
+    let fname = document.getElementById("fname").value;
+    let day = document.getElementById("day").value;
+    let month = document.getElementById("month").value;
+    let year = document.getElementById("year").value;
+    let mobile = document.getElementById("mnum").value;
+    let course = document.getElementsByName("course");
+
+    if(fname==""){ alert("First cannot be empty");
+        document.getElementById("span1").textContent ="Invalid First Name";return false;}
+    if(day=="" || month=="" || year==""){ alert("Select complete DOB"); return false; }
+    if(mobile.length!=10){ alert("Mobile number must be 10 digits"); return false; }
+    let selected = false;
+    for(let c of course){ if(c.checked){ selected=true; break; } }
+    if(!selected){ alert("Select a course"); return false; }
+    alert("Form submitted successfully");
+    return true;
+}
+</script>
+
+    </head>
+    <body>
+        <h1>Student Registration Form</h1>
+        <form method="post" action="#" onsubmit="return validate()">
+            <table border="1">
+                <tr>
+                    <td >FIRST NAME</td>
+                    <td><input type="text" name="fname" id="fname">(max 30 character)<span id="span1"></span></td>
+                </tr>
+                <tr>
+                    <td>LAST NAME</td>
+                    <td><input type="text" name="lname" id="lname">(max 30 character)</td>
+                </tr>
+                <tr>
+                    <td>DATE OF BRITH</td>
+                    <td>
+                        <select name="day" id="day" >
+                            
+                            <option value="">Day</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                            <option value="13">13</option>
+                            <option value="14">14</option>
+                            <option value="15">15</option>
+                            <option value="16">16</option>
+                            <option value="17">17</option>
+                            <option value="18">18</option>
+                            <option value="19">19</option>
+                            <option value="20">20</option>
+                            <option value="21">21</option>
+                            <option value="22">22</option>
+                            <option value="23">23</option>
+                            <option value="24">24</option>
+                            <option value="25">25</option>
+                            <option value="26">26</option>
+                            <option value="27">27</option>
+                            <option value="28">28</option>
+                            <option value="29">29</option>
+                            <option value="30">30</option>
+                            <option value="31">31</option>
+                        </select>
+                        <select name="month" id="month" >
+                            <option value="">Month</option>
+                            <option value="jan">jan</option>
+                            <option value="feb">feb</option>
+                            <option value="mar">mar</option>
+                            <option value="apr">apr</option>
+                            <option value="may">may</option>
+                            <option value="jun">jun</option>
+                            <option value="jul">jul</option>
+                            <option value="aug">aug</option>
+                            <option value="sep">sep</option>
+                            <option value="oct">oct</option>
+                            <option value="nov">nov</option>
+                            <option value="dec">dec</option>
+                    
+
+
+                        </select>
+                        <select name="year" id="year" >
+                            <option value="">year</option>
+                            <option value="2000">2000</option>
+                            <option value="2001">2001</option>
+                            <option value="2002">2002</option>
+                            <option value="2003">2003</option>
+                            <option value="2004">2004</option>
+
+                          
+                            
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>EMAIL ID </td>
+                    <td><input type="email" name="email" id="email"></td>
+                </tr>
+                <tr>
+                    <td>MOBILE NUMBER</td>
+                    <td><input type="text" id="mnum"  name="mnum">(10 digit number)</td>
+                </tr>
+                <tr>
+                    <td>GENDER</td>
+                    <td>Male<input type="radio" name="gender" id="">Female<input type="radio" name="gender" id=""></td>
+                </tr>
+                <tr>
+                    <td>ADDRESS</td>
+                    <td><textarea name="" id="" cols="30"></textarea></td>
+                </tr>
+                <tr>
+                    <td>CITY</td>
+                    <td><input type="text" name="" id="">(max 30 characters)</td>
+                </tr>
+                <tr>
+                    <td>PIN CODE</td>
+                    <td><input type="number" name="" id="">(6 digit number)</td>
+                </tr>
+                <tr>
+                    <td>STATE</td>
+                    <td><input type="text" name="" id="">(max 30 characters)</td>
+                </tr>
+                <tr>
+                    <td>COUNTRY</td>
+                    <td><input type="text" name="" id="" placeholder="India"></td>
+                </tr>
+                <tr>
+                    <td>HOBBIES</td>
+                    <td>
+                        Drawing<input type="checkbox" name="" id="">
+                        Singing<input type="checkbox" name="" id="">
+                        Dancing<input type="checkbox" name="" id="">
+                        Skectching<input type="checkbox" name="" id=""><br>
+                         Others<input type="checkbox" name="" id="">
+                        <input type="text" name="" id="">
+                    </td>
+                </tr>
+                <tr>
+                    <td>QUALIFICATION</td>
+                    <td>
+                        <table>
+                            <tr>
+                                <th>SL No.</th>
+                                <th>Examination</th>
+                                <th>Board</th>
+                                <th>Percentage</th>
+                                <th>Year of Passing</th>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>Class X</td>
+                                <td><input type="text" name="" id=""></td>
+                                <td><input type="text" name="" id=""></td>
+                                <td><input type="text" name="" id=""></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Class XII</td>
+                                <td><input type="text" name="" id=""></td>
+                                <td><input type="text" name="" id=""></td>
+                                <td><input type="text" name="" id=""></td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Graduation</td>
+                                <td><input type="text" name="" id=""></td>
+                                <td><input type="text" name="" id=""></td>
+                                <td><input type="text" name="" id=""></td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>Masters</td>
+                                <td><input type="text" name="" id=""></td>
+                                <td><input type="text" name="" id=""></td>
+                                <td><input type="text" name="" id=""></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td>(10 char max)</td>
+                                <td>(upto 2 decimal)</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>COURSES APPLIED FOR</td>
+                    <td>MCA<input type="radio" name="course" value="MCA" id="">
+                       M.Tech <input type="radio" name="course" value="Mtech" id="">
+                        M Sc<input type="radio" name="course" value="Msc" id="">
+                        Ph D<input type="radio" name="course" value="phd" id=""></td>
+                </tr>
+                <tr>
+                    <td>TYPE YOUR PASSWORD</td>
+                    <td><input type="password" name="" id="">(30 characters)</td>
+                </tr>
+                <tr>
+                    <td>UPLOAD YOUR PHOTO</td>
+                    <td><input type="file" name="" id="">
+                    </td>
+                </tr>
+                <tr>
+                    <td>DATE OF TC</td>
+                    <td><input type="date" name="" id=""></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <div class="button">
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                      
+                    </div>
+
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </body>

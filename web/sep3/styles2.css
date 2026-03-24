@@ -1,0 +1,10 @@
+.background-image-text {
+  background-image: url('fcc-logo.svg');
+  color: white;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.75);
+}
+img{
+  border: 2px solid black;
+  border-radius: 10px;
+}

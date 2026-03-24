@@ -1,0 +1,21 @@
++-----------------------------+
+|       EnhancedString        |
++-----------------------------+
+| - str : String              |
++-----------------------------+
+| + EnhancedString(str)       |
+| + reverse() : String        |
+| + reverseEachWord() : String|
+| + countOccurrence(ch) : int |
+| + toTitleCase() : String    |
++-----------------------------+
+
+          ▲
+          |
+          | uses
+          |
++-----------------------------+
+|   EnhancedStringDriver      |
++-----------------------------+
+| + main(args) : void         |
++-----------------------------+

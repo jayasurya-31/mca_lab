@@ -1,0 +1,32 @@
+a {
+  display: block;
+  text-decoration: none;
+  padding: 6px 8px 6px 16px;
+  color: white;
+  margin-bottom: 2em;
+}
+
+a:hover {
+  color: red;
+}
+
+li {
+  list-style: none;
+}
+
+.navbar {
+  height: 100%;
+  width: 160px;
+  padding-top: 20px;
+  background-color: green;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.main {
+  position: relative;
+  left: 160px;
+  padding: 0 10px;
+  width: 100%;
+}

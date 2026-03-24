@@ -1,0 +1,125 @@
+//sep 15
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charseet="UTF-8">
+        <meta name="viewport" content="width=device-width , initial-scale=1.0">
+        <style>
+
+            :empty{
+                display:none;
+
+            }
+            tr:nth-child(even){
+                color:sandybrown;
+            }
+            tr:nth-child(odd){
+                color:olivedrab;
+            }
+            tr:first-child{
+                color:black;
+            }
+            .container div:only-child{
+                border:2px solid crimson;
+                padding:10px;
+                background-color:lightblue;
+
+            }
+            section p:first-of-type {
+                background-color:lightgreen;
+            }
+            section p:last-of-type{
+                background-color:lightblue;
+            }
+            div p:nth-of-type(2){
+                color:red;
+                font-weight:bold;
+            }
+
+             button,
+a.button,
+input[type='submit'],
+input[type='reset'] {
+  background-color: darkblue;
+  color: white;
+  border: 1px solid darkblue;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: inline-block;
+  margin: 5px;
+  font-size: 16px;
+  text-align: center;
+}
+
+:is(button,a.button,input[type='submit'],input[type='reset']):hover {
+  background-color: lightblue;
+  border-color: lightblue;
+}
+             
+
+        </style>
+    </head>
+    <body>
+        <ol>
+            <li>run</li>
+            <li>walik</li>
+            <li>swim</li>
+            <li></li>
+        </ol>
+
+        <table>
+  <tr>
+    <th>Item</th>
+    <th>Price</th>
+  </tr>
+  <tr>
+    <td>Apple</td>
+    <td>$1.00</td>
+  </tr>
+  <tr>
+    <td>Banana</td>
+    <td>$0.50</td>
+  </tr>
+  <tr>
+    <td>Orange</td>
+    <td>$0.80</td>
+  </tr>
+</table>
+
+        <div class="container">
+  <div>This is the only item in this container.</div>
+</div>
+
+<div class="container">
+  <div>This is one of two items in this container.</div>
+  <div>Here is the second item.</div>
+</div>
+
+    <section>
+  <h2>Introduction</h2>
+  <p>This is the first paragraph in the first section</p>
+  <p>This is the second paragraph in the first section</p>
+</section>
+<section>
+  <h2>Details</h2>
+  <p>This is the first paragraph in the second section.</p>
+  <p>This is the second paragraph in the second section.</p>
+</section>
+         <div class="container">
+  <p>First paragraph</p>
+  <h2>First heading</h2>
+  <p>Second paragraph</p>
+  <p>Third paragraph</p>
+  <h2>Second heading</h2>
+</div>
+   <button>Click Me</button>
+<a href="#" class="button">Click Me Too</a>
+<input type="submit" value="Submit" />
+<input type="reset" value="Reset" />
+         
+
+    </body>
+    
+</html>

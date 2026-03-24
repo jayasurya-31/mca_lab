@@ -1,0 +1,10 @@
+h1{
+    background-color: red;
+    color:antiquewhite;
+}
+img{
+    margin:auto;
+    max-width: 600px;
+    padding:auto;
+    display: flex;
+}

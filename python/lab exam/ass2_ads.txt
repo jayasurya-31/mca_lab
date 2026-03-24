@@ -1,0 +1,6 @@
+1. Write notes on following topics
+a) Blockchain Introduction
+b) Blockchain Architecture
+c) Blockchain Data Structures and Data types
+d) Contract Data
+e) Problems to be solved in Blockchain data analysis

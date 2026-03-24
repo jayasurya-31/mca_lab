@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration Form</title>
+
+<script>
+function validate(){
+    let fname=document.getElementById("fname").value;
+    let d=document.getElementById("day").value;
+    let m=document.getElementById("month").value;
+    let y=document.getElementById("year").value;
+    let mob=document.getElementById("mnum").value;
+    let c=document.getElementsByName("course");
+    
+    if(fname==""){alert("First name cannot be empty"); return false;}
+    if(d==""||m==""||y==""){alert("Select complete DOB"); return false;}
+    if(mob.length!=10){alert("Mobile number must be 10 digits"); return false;}
+    
+    let ok=false;
+    for(let x of c){ if(x.checked){ok=true; break;} }
+    if(!ok){alert("Select a course"); return false;}
+
+    alert("Form submitted successfully");
+    return true;
+}
+</script>
+</head>
+
+<body>
+<h1>Student Registration Form</h1>
+
+<form onsubmit="return validate()">
+<table border="1">
+
+<tr>
+<td>FIRST NAME</td>
+<td><input type="text" id="fname"></td>
+</tr>
+
+<tr>
+<td>LAST NAME</td>
+<td><input type="text" id="lname"></td>
+</tr>
+
+<tr>
+<td>DOB</td>
+<td>
+<select id="day">
+<option value="">Day</option>
+<option>1</option><option>2</option><option>3</option><option>4</option>
+<option>5</option><option>6</option><option>7</option><option>8</option>
+<option>9</option><option>10</option><option>11</option><option>12</option>
+<option>13</option><option>14</option><option>15</option><option>16</option>
+<option>17</option><option>18</option><option>19</option><option>20</option>
+<option>21</option><option>22</option><option>23</option><option>24</option>
+<option>25</option><option>26</option><option>27</option><option>28</option>
+<option>29</option><option>30</option><option>31</option>
+</select>
+
+<select id="month">
+<option value="">Month</option>
+<option>jan</option><option>feb</option><option>mar</option><option>apr</option>
+<option>may</option><option>jun</option><option>jul</option><option>aug</option>
+<option>sep</option><option>oct</option><option>nov</option><option>dec</option>
+</select>
+
+<select id="year">
+<option value="">Year</option>
+<option>2000</option><option>2001</option><option>2002</option>
+<option>2003</option><option>2004</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>EMAIL</td>
+<td><input type="email" id="email"></td>
+</tr>
+
+<tr>
+<td>MOBILE</td>
+<td><input type="text" id="mnum" placeholder="10 digits"></td>
+</tr>
+
+<tr>
+<td>COURSES</td>
+<td>
+<input type="radio" name="course" value="MCA">MCA
+<input type="radio" name="course" value="Mtech">M.Tech
+<input type="radio" name="course" value="Msc">M Sc
+<input type="radio" name="course" value="PhD">Ph D
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+</td>
+</tr>
+
+</table>
+</form>
+
+</body>
+</html>

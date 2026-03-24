@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>Quiz</title>
+<style>
+#quiz{width:400px;margin:auto;font-size:large}
+</style>
+</head>
+<body>
+<div id="quiz">
+<h2 style="text-align:center">Quiz</h2>
+<form id="qform">
+<p>HTML stands for?</p>
+<input type="radio" name="a1" value="1">a) Hyper Text Markup Language<br>
+<input type="radio" name="a1" value="0">b) Home Tool Markup Language<br>
+<input type="radio" name="a1" value="0">c) Hyperlink and Text Markup Language
+
+<p>Tag to include JavaScript?</p>
+<input type="radio" name="a2" value="0">a) JS<br>
+<input type="radio" name="a2" value="1">b) script<br>
+<input type="radio" name="a2" value="0">c) javascript
+
+<p>Language for styling?</p>
+<input type="radio" name="a3" value="0">a) HTML<br>
+<input type="radio" name="a3" value="1">b) CSS<br>
+<input type="radio" name="a3" value="0">c) Python
+<p><button>Submit</button></p>
+</form>
+<h2 id="res"></h2>
+</div>
+
+<script>
+document.getElementById("qform").onsubmit=e=>{
+e.preventDefault();
+let s=0;
+document.querySelectorAll('input[type=radio]:checked').forEach(i=>s+=+i.value);
+document.getElementById("res").textContent="Total Score: "+s+"/3";
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=devive-width initial-scale=1.0">
+    <title>sept 14</title>
+    <style>
+        a:hover {
+            background: crimson;
+            text-decoration: none;
+        }
+        a:any-link{
+            color:cornflowerblue;
+        }
+        a:visited {
+            color: purple;
+        }
+
+section:target {
+  
+  border: 2px solid green;
+  padding: 10px;
+}       
+
+        :root{
+            background:black;
+            color: peachpuff;
+        }
+
+        button:active {
+            background: greenyellow;
+        }
+
+        .container p:first-child {
+            background: lightcoral;
+            padding: 2rem;
+        }
+
+        .container p:last-child {
+            background: rgb(0, 255, 21);
+            padding: 0.6rem;
+        }
+
+        .btn:hover {
+            background-color: darkgreen;
+            color: white;
+            cursor: pointer;
+        }
+
+        input:focus {
+            outline: 2px solid darkgreen;
+            border-radius: 4px;
+        }
+
+        input:hover {
+            background-color: orange;
+        }
+
+        input:required {
+            border: 2px solid orange;
+        }
+
+        .checkbox :checked {
+            appearance: none;
+            width: 12px;
+            height: 12px;
+            background-color: white;
+        }
+
+        .form :focus-within {
+            background-color: blueviolet;
+        }
+
+        input:valid {
+            border-color: green;
+        }
+
+        input:invalid {
+            border-color: red;
+        }
+    </style>
+</head>
+<body>
+    <button>
+        <a href="file:///D:/code/web/sep2/sep14/test.html" target="_parent">click</a>
+    </button>
+        <a href="file:///D:/code/web/sep2/sep14/test.html" target="_parent">click</a>
+        <a href="file:///D:/code/web/sep2/sep14/test.html" target="_parent">click</a>
+        <a href="#section2">click to name</a>
+        <a href="file:///D:/code/web/sep2/sep14/test.html" target="_parent">click</a>
+        <a href="google.com" target="_parent">click</a>
+
+        <section id="section2">
+  <h2>Features</h2>
+  <p>This section describes the features.</p>
+</section>
+
+    <div class="container">
+        <p>first child</p>
+        <p>second child</p>
+        <p>thrid child</p>
+        <p>fouth-child</p>
+        <p>5</p>
+    </div>
+
+    <div class="form">
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" />
+
+            <button type="submit">Submit</button>
+            <input type="text" name="name" id="name">
+            Agree <input type="checkbox" name="" id="checkbox">
+        </form>
+    </div>
+
+    <button class="btn">Hover Over Me</button>
+</body>
+</html>

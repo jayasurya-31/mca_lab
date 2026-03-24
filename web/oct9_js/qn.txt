@@ -1,0 +1,23 @@
+
+20MCA133 Web Programming Lab
+Lab Cycle - JavaScript
+1. Validate the following user inputs in the Student Registration Form
+Note: Use the form created in Experiment No. 6.
+a) First Name should not be blank
+b) Value should be selected for Day, Month and Year in Date of Birth
+c) Mobile number length should be 10
+d) At least one option is selected for Course field
+
+
+
+2. Develop a web application using JavaScript to change the background colour of the
+webpage when the following events of the button “change background colour” occur.
+[Hint: use addEventListener Method]
+a. Double click – background colour changed to green.
+b. Single click – background colour changed to red.
+
+
+
+3. Create a web application using JavaScript to turn on / off the given light bulb.
+Hints: change the ‘src’ attribute of the image tag when clicking buttons.
+Sample Outputs 

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+</head>
+<body>
+    <script>
+        function validateForm() {
+            // First Name validation
+            let firstName = document.getElementById("firstName").value;
+            if (firstName.trim() == "") {
+                alert("First Name cannot be blank");
+                
+            }
+            // Date of Birth validation
+            let day = document.getElementById("day").value;
+            let month = document.getElementById("month").value;
+            let year = document.getElementById("year").value;
+            if (day == "" || month == "" || year == "") {
+                alert("Please select complete Date of Birth");
+            
+            }
+            // Mobile number validation
+            let mobile = document.getElementById("mobile").value;
+            if (mobile.length != 10) {
+                alert("Mobile number must be 10 digits");
+                
+            }
+
+            // Course validation
+            let html = document.querySelector('input[value="html"]').checked;
+            let css = document.querySelector('input[value="css"]').checked;
+            let javascript = document.querySelector('input[value="javascript"]').checked;
+            
+            if (!html && !css && !javascript) {
+                alert("Please select at least one course");
+            }
+            return true;
+        
+        }
+    </script>
+
+    <form onsubmit="validateForm()" method="get" action="#">
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" name="firstName"><br><br>
+
+        <label>Date of Birth:</label>
+        <select id="day">
+            <option value="">Day</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+
+            <!-- Add days 1-31 -->
+        </select>
+        <select id="month">
+            <option value="jan">Month</option>
+            <option value="feb">jan</option>
+            <option value="mar">mar</option>
+            <option value="april">feb</option>
+
+            <!-- Add months 1-12 -->
+        </select>
+        <select id="year">
+            <option value="2121">Year</option>
+            <option value="2121">2122</option>
+            <option value="2123">2123</option>
+            <option value="2124">2124</option>
+
+            <!-- Add years -->
+        </select><br><br>
+
+        <label for="mobile">Mobile:</label>
+        <input type="number" id="mobile" name="mobile"><br><br>
+
+        <label>Courses:</label><br>
+        <input type="checkbox" name="course" value="html">HTML
+        <input type="checkbox" name="course" value="css">CSS
+        <input type="checkbox" name="course" value="javascript">JavaScript<br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+    
+</body>
+</html>

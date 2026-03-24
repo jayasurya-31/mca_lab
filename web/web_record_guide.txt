@@ -1,0 +1,198 @@
+1 HTML - DEMONSTRATION OF BASIC TAGS
+
+1.Create a basic web page: Set your name as the title of web page. Add a main heading using <h1> tag. Include a paragraph that introduce you.
+2 Add Lists: Create an ordered list to display your hobbies, Create an unordered list to show your favourite movies
+3. Use a descriptive list: Add a descriptive list to describe the subjects you study. Each subject should have a short explanation.
+4. Insert an image with a link: Add an image to the web page .Make the image clickable that it links to another website.
+5. Apply styling: Set a background color for the entire page (lightgrey).Change the color of the heading to white with background-color(meduiumseagreen).Style the paragraph  text to appear in blue color with a font size of 18 px. Use a different font family
+
+----------------------------------------
+2 HTML - TABLES
+
+Create a web page named fees.html that displays the fee structure of a college.
+1 Use a table to display the following details
+----------------------------------------------------
+|Progarm Level |Course | Description |Fee(per year)|
+|Undergraduate |B Tech |4 Years      |₹60000       |
+|              |B Sc   |3 Years      |₹35000       |
+|Postgraduate  |M Tech |2 Years      |₹80000       |
+|              |MBA    |2 Years      |₹75000       |
+|              |MCA    |2 Years      |₹65000       |
+----------------------------------------------------
+
+----------------------------------------
+3 HTML - IMAGES AND HYPERLINKS
+
+Create an attractive webpage showing the images and description of at least three festivals in India. Set width and height of the images as 500px and 700px respectively. When an image of a festival is clicked, user must redirect to another webpage showing details of that festival. The new webpage should be opened in another tab.
+
+
+
+----------------------------------------
+4 HTML - IFRAMES
+Using HTML Iframes create a webpage with two frames. One frame contains list of items as hyperlinks - Fruits, Vegetables, Flowers and Trees. When an item is selected, details and images of the selected item should be displayed on right frame.
+|-----------|------------------------------------------|
+|Fruits     |					       |
+|Vegetables |Select any of the items shown on the left |
+|Flowers    |					       |
+|Trees      |					       |
+--------------------------------------------------------
+ Left Frame   Right Frame
+
+----------------------------------------
+5 HTML - STUDENT REGISTRATION FORM
+
+Create the following Student Registration Form
+
+----------------------------------------
+6 CSS - INTERNAL STYLE SHEETS
+
+Using Internal style sheets, create a web page showing your biodata, with the following styles:
+ a. Put your Name in <h1> tag, center aligned.
+ b. Add following via <h2> tags, Personal Details, Educational Details, . Put the respective contents below, in list format.
+ c. Add contact details at the bottom including mail id and mobile number.
+ d. Style all <h1> tags as red colored and center aligned and all <h2> tags as white colored with background color blue.
+ e. Display <p> elements with a border
+ f. Change the background color of the page to yellow.
+
+
+
+----------------------------------------
+7 CSS - EXTERNAL STYLE SHEETS
+
+Using External Style Sheets, create a web page with following styles:
+
+ a. Create different paragraphs defining different selectors in CSS. Each paragraph should be defined with appropriate labels for making styles of each selector.
+ b. Style each selector with unique font color, and background color.
+
+
+
+----------------------------------------
+8 CSS - STRIPPED TABLE
+Create a stripped table using CSS.
+ a) Use Id attribute of the table as CSS Selector.
+ b) Table header must have 20px top and bottom padding, left text align, white text color, background color as #b22222, 1px solid grey color top, bottom, left and right borders.
+ c) Each table data/cell must have 8px padding on four sides.
+ d) Each table data/cell must have 1px solid grey color top, bottom, left and right borders.
+ e) Table borders should be collapsed into a single border.
+ f) Table width should be 100% of the document body and use sans-serif font family.
+ g) Highlight table rows on mouse over by setting ‘burlywood’ background color.
+ h) Add background-color #f2f2f2 to all even table rows.
+
+
+
+----------------------------------------
+9 CSS - IMAGE ALIGNMENT
+Create a webpage with a center aligned Image using CSS.
+To center the image in the document body, use display and margin CSS properties.
+
+
+
+
+----------------------------------------
+10 CSS - SIDE NAVIGATION BAR
+Create a fixed full size side navigation bar using CSS.
+a) Create a div tag with class name ‘sidenav’ and hyperlinks – About us, Departments, Vision and Mission and Contact us.
+b) Create a div with class name ‘main’ and h1 tag for heading ‘side bar example’.
+c) CSS for anchor tag
+ - Set as Block element.
+ - Text decoration none
+ - Top, right, bottom, left padding 6px, 8px, 6px and 16px respectively.
+ - Text color white.
+d) CSS for side nav div tag
+ - Height stretches full document height.
+ - Width 160px, Padding top 20px.
+ - Background color green.
+ - Use position, top, left properties to create a fixed full size side navigation bar on top left corner.
+ - Highlight menus on mouse over by setting ‘red’ Text color)
+ - CSS for main div tag
+ - Left margin should be same as the width of the sidenav div.
+ - Top and bottom paddings are 0px
+ - Right and left paddings are 10px
+ - Set 2000px as height.
+
+
+----------------------------------------
+11)/////Student registration form validation
+1. Validate the following user inputs in the Student Registration Form
+Note: Use the form created in Experiment No. 6.
+a) First Name should not be blank
+b) Value should be selected for Day, Month and Year in Date of Birth
+c) Mobile number length should be 10
+d) At least one option is selected for Course field
+
+--------------------------------------------------------
+12)////////Event listener bg color change
+2. Develop a web application using JavaScript to change the background colour of the
+webpage when the following events of the button “change background colour” occur.
+[Hint: use addEventListener Method]
+a. Double click – background colour changed to green.
+b. Single click – background colour changed to red.
+
+-------------------------------------------------
+13)/////////img tag manipulation
+3. Create a web application using JavaScript to turn on / off the given light bulb.
+Hints: change the ‘src’ attribute of the image tag when clicking buttons.
+Sample Output
+
+
+
+---------------------------------------------------
+14)///////////////Get php
+Q14. Write a PHP program to check whether the given number is odd or even.
+[ Hint: Number should be read using Textbox, Use GET Method]
+
+
+ -------------------------------------------
+15)//////////////POST METHODE
+
+Q15. Write a PHP program to print the factorial of a number
+[ Hint: use for loop, Number should be read using Textbox, Use POST Method]
+
+
+-------------------------------------------------
+16)/////////////////////REQUEST
+
+Q16. Develop a PHP web application for reading details of a student such as Name, Email Id,
+Address, Gender, Date of Birth etc and display details when submit button is pressed.
+[Use $_REQUEST variable: The $_REQUEST variable is a super global variable, which can
+hold the content of both $_GET and $_POST variable.]
+
+----------------------------------------------------------
+17)//////////////////ELECTRICITY BILL
+
+Q17. Develop a PHP web application to compose Electricity bill from user input based on a
+given tariff using PHP.
+
+
+--------------------------------------------
+18)///////////PRINT_R FUNCTION
+Q18. Build a PHP code to store name of students in an array and display it using print_r
+function. Sort and display the same using asort & arsort functions
+
+
+----------------------------------------------------
+19)//////////////PHP MY SQL
+Q19. Using PHP and MySQL, develop a program to accept book information such as book_no
+(primary key), title, edition and publisher from a web page and store the information in a table
+named ‘book_details’. Also display the details of all books using a HTML Table. A search
+facility for a book with the title specified by the user should also be given to display the search results with proper headings.
+
+
+
+
+------------------------------
+20) PHP SESSION LOGIN PAGE
+
+Q20. Create a Login form using PHP. The user is first served a login page which takes username
+and password. After submitting the details, the server checks these values against the data from
+a database and takes the following decisions:
+a) If username and password matches, user must be redirected to a welcome page
+displaying a welcome message for user. [ Use Session variable]
+b) If username matches and password doesn't match then display the message “Incorrect
+password”.
+c) If password matches and username doesn't match then display the message “Incorrect
+username”.
+
+
+
+------------------------------------

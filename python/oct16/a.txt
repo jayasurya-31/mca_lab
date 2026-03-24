@@ -1,0 +1,22 @@
+a.txt
+import textwrap
+s = "Python programming is fun"
+print(textwrap.fill(s, width=5))
+s = "ABCDCDC"
+sub = "CDC"
+count = 0
+for i in range(len(s)):
+    if s[i:i+len(sub)] == sub:
+        count += 1
+print(count)
+name = "Kannan"
+age = 22
+print(f"My name is {name} and I am {age} years old.")
+s = "hello"
+pos = 1
+char = 'a'
+s = s[:pos] + char + s[pos+1:]
+print(s)  # hallo
+s = "this is a word and this word is repeated"
+word = "word"
+print(s.split().count(word))

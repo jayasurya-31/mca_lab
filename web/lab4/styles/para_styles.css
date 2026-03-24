@@ -1,0 +1,19 @@
+.c1{
+    color:white;
+    background-color: red;
+}#p1{
+    color:white;
+    background-color:black;
+}p{
+    color:black;
+    background-color:aliceblue;
+}h3,.g1{
+
+    color:red;
+    background-color: white;
+}* {
+    font-family: cursive;
+}h1{
+    font-size: 1.5rem;
+    text-align: center;
+}

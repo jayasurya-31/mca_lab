@@ -1,0 +1,45 @@
+\renewcommand{\probTitle}{Create a list using lambda function}  %#EDIT2024
+\renewcommand{\probDate}{07-11-2025}  %#EDIT2024
+
+\setlength{\headheight}{14.49998pt}
+\refstepcounter{chapter}
+\chapter*{Problem \thechapter. \probTitle{}}
+\addchaptertoc{\probTitle}{\probDate}
+
+\phantomsection % Create an anchor for the hyperlink
+
+
+
+\begin{center}
+	\begin{tabular}{l r}
+		Date Performed: & \probDate \\ 
+	\end{tabular}
+\end{center}
+\setlength\parindent{0pt}
+
+\textbf{Problem Statement} : Write a Python progarm to \\ i)Accept n integers \\ii)print a list of these numbers precceded by Rs. \\%#EDIT2024
+
+
+\textbf{Algorithm} \\
+\newpage %#EDIT2024 - if required additional space for algorithm
+
+\textbf{Source Code} \\
+\lstinputlisting{experiments/code/exp32_lambda.py} %#EDIT2024
+
+
+\textbf{TestLog} \\
+%#EDIT2024
+
+\begin{table}[ht]
+    \centering
+    \begin{tabular}{|p{2cm}|p{5cm}|p{5cm}|p{2.5cm}|} \hline 
+        \rowcolor{lightgray}
+         TestCase ID&  Input&  Expected Output&  Obtained Expected Output(Yes/No) ?\\ \hline 
+         101& texttt{5\newline 20\newline 0 \newline 1001\newline 51\newline 100005\newline} & texttt{['Rs.20','Rs.0','Rs.51','Rs.100005']} & Yes \\ \hline 
+         102& texttt{3\newline 500\newline 1500\newline 2500\newline} & texttt{['Rs.500','Rs.1500','Rs.2500']} & Yes \\ \hline
+         103& texttt{4\newline 10\newline 20\newline 30\newline 40\newline} & texttt{['Rs.10','Rs.20','Rs.30','Rs.40']} & Yes \\ \hline
+    \end{tabular}
+    \caption{TestLog}
+    \label{tab:{\probTitle}_label}
+\end{table}
+\textbf{Result}\newline The progarm is successfully executed and passed all test cases. %#EDIT2024

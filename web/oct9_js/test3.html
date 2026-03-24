@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light Bulb Control</title>
+    <style>
+        .container {
+            text-align: center;
+            margin-top: 50px;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img id="bulb" src="" alt="Light Bulb">
+        <br>
+        <button onclick="turnOn()">Turn On</button>
+        <button onclick="turnOff()">Turn Off</button>
+    </div>
+
+    <script>
+        function turnOn() {
+            document.getElementById('bulb').src = 'https://www.w3schools.com/js/pic_bulbon.gif';
+        }
+
+        function turnOff() {
+            document.getElementById('bulb').src = 'https://www.w3schools.com/js/pic_bulboff.gif';
+        }
+    </script>
+</body>
+</html></div>

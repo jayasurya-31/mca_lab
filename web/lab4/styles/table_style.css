@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(255, 255, 255);
+}table{
+    width: 100%;
+    font-family: sans-serif;
+    border-collapse: collapse;
+}#thead{
+    padding:20px;
+    text-align:left;
+    color:white;
+    background-color: #b22222;
+    border:1px solid grey;
+
+}th,td{
+    padding:8px;
+    border: 1px solid grey;
+
+}tr:hover{
+    background-color:burlywood;
+    
+}tr:nth-child(even){
+    background-color: #f2f2f2;
+}

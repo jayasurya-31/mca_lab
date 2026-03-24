@@ -1,0 +1,35 @@
+--------------------------------
+|           Employee            |
+--------------------------------
+| - id : int                    |
+| - name : String               |
+| - salary : double             |
+| - address : String            |
+--------------------------------
+| + Employee(id, name,          |
+|   salary, address)            |
+--------------------------------
+               ▲
+               |
+           Inheritance
+               |
+--------------------------------
+|          Instructor           |
+--------------------------------
+| - department : String         |
+| - subjectsTaught : String     |
+--------------------------------
+| + Instructor(id, name,        |
+|   salary, address,            |
+|   department, subjectsTaught) |
+| + display() : void            |
+--------------------------------
+               ▲
+               |
+        Object Creation
+               |
+--------------------------------
+|             Main              |
+--------------------------------
+| + main(args : String[]) : void|
+--------------------------------

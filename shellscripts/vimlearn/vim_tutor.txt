@@ -1,0 +1,15 @@
+i - insert mode
+esc - return to normal mode
+: - command line mode
+wq - write and quit
+q! - quit
+h - left
+j - down
+k - up
+l - right
+
+u - undo
+dd - delete line
+yy - copy
+p - paste
+/ - search

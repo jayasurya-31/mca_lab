@@ -1,0 +1,77 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <meta charset="UTF-8">
+        <style>
+            article:has(h2){
+                border:2px solid hotpink;
+            }
+            article:has(h3){
+                border:4px solid crimson;
+            }
+
+.cta-button {
+  background-color: orange;
+  border: none;
+  padding: 10px 30px;
+  cursor: pointer;
+  position: relative;
+}
+
+.cta-button::after {
+  content: "➡️";
+  position: absolute;
+  right: 5px;
+  bottom: 6px;
+  font-size: 1.125rem;
+  transition: transform 0.3s ease;
+}
+
+.cta-button:hover::after {
+  transform: translateX(4px);
+}      
+
+p::first-letter {
+  font-size: 4rem;
+}
+
+
+li::marker {
+  color: crimson;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+             
+        </style>
+    </head>
+    <body>
+        <article>
+        <h2>Subheading</h2>
+        <p>Lorem ipsum dolor sit amet.</p>
+        </article>
+
+        <article>
+        <h3>A point</h3>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        </article>
+        <button class="primary">Primary Button</button>
+        <button class="secondary">Secondary Button</button>
+        <button class="cta-button">Another Secondary Button</button>
+        <ul>
+  <li>Unordered list item 1</li>
+  <li>Unordered list item 2</li>
+  <li>Unordered list item 3</li>
+  <li>Unordered list item 4</li>
+</ul>
+
+<ol>
+  <li>Ordered list item 1</li>
+  <li>Ordered list item 2</li>
+  <li>Ordered list item 3</li>
+  <li>Ordered list item 4</li>
+</ol>
+    </body>
+    

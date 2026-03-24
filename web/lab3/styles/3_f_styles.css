@@ -1,0 +1,21 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aliceblue;
+    text-align: center;
+}
+
+h2{
+    color:darkgreen;
+}
+img{
+    width:500px;
+    height:700px;
+}
+
+/*.container{
+    background-color: antiquewhite;
+    padding:20px;
+    margin: auto;
+    width:70%;
+    border-radius: 10px;
+}*/

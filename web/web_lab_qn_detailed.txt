@@ -1,0 +1,90 @@
+
+### **1. HTML - Basic Tags**
+
+**Question:**
+Design a basic webpage using HTML. Set your name as the webpage title. Add a main heading using the `<h1>` tag and a paragraph introducing yourself. Create an ordered list for your hobbies and an unordered list for your favorite movies. Add a descriptive list explaining the subjects you study. Insert an image that links to another website when clicked. Apply simple styling: set a light grey background, use a white heading with a mediumseagreen background, and style the paragraph text in blue with 18px font size and a readable font family.
+**Aim:**
+To create a basic HTML webpage using headings, lists, images, links, and inline styles to demonstrate the structure and presentation of web content.
+
+---
+
+### **2. HTML - Tables**
+
+**Question:**
+Create a webpage named *fees.html* to display a college fee structure using an HTML table. Include program levels, course names, course duration, and annual fee details for undergraduate and postgraduate programs. Apply proper table borders and alignment.
+**Aim:**
+To design and display structured data using HTML tables with organized rows and columns.
+
+---
+
+### **3. HTML - Images and Hyperlinks**
+
+**Question:**
+Develop an attractive webpage showcasing at least three major Indian festivals. Each festival should have an image and a short description. Set the image dimensions (width: 500px, height: 700px). When an image is clicked, open a detailed page about that festival in a new browser tab.
+**Aim:**
+To demonstrate the use of images, hyperlinks, and multiple webpages in HTML.
+
+---
+
+### **4. HTML - Iframes**
+
+**Question:**
+Create a webpage using HTML iframes divided into two frames. The left frame should display hyperlinks for Fruits, Vegetables, Flowers, and Trees. When a user clicks an item, the right frame should display the related images and details.
+**Aim:**
+To use HTML iframes to display and navigate multiple pages within a single browser window.
+
+---
+
+### **5. HTML - Student Registration Form**
+
+**Question:**
+Design a student registration form using HTML form elements. Include fields such as name, age, gender, date of birth, email, mobile number, course selection, and password. Add submit and reset buttons to complete the form.
+**Aim:**
+To design an interactive HTML form to collect student details for registration purposes.
+
+---
+
+### **6. CSS - Internal Style Sheet**
+
+**Question:**
+Create a webpage displaying your biodata and apply internal CSS styling. Include your name in an `<h1>` tag (center aligned), personal and educational details under `<h2>` tags, and contact information at the bottom. Style all `<h1>` tags with red color and center alignment, `<h2>` tags with white text on a blue background, paragraphs with borders, and the background color of the page as yellow.
+**Aim:**
+To apply internal CSS for styling HTML content and controlling layout and color scheme within the same HTML file.
+
+---
+
+### **7. CSS - External Style Sheet**
+
+**Question:**
+Create a webpage using an external CSS file. Define different paragraphs to demonstrate various CSS selectors (element, class, and ID). Assign unique font colors, background colors, and text styles for each selector type.
+**Aim:**
+To demonstrate the use of external CSS and the application of multiple selectors for webpage styling.
+
+---
+
+### **8. CSS - Striped Table**
+
+**Question:**
+Design a striped table using CSS. Assign an ID to the table for CSS selection. Style the header with padding, white text, and a dark red background (`#b22222`). Set borders for all cells, collapse the table borders, and ensure even rows have a light background color (`#f2f2f2`). Highlight rows with a burlywood background color when hovered. Set the table width to 100% and use a sans-serif font.
+**Aim:**
+To style and enhance the readability of tabular data using CSS properties and selectors.
+
+---
+
+### **9. CSS - Image Alignment**
+
+**Question:**
+Create a webpage with a center-aligned image using CSS. Apply properties such as `display: block` and `margin: auto` to align the image horizontally in the document.
+**Aim:**
+To apply CSS properties for aligning images and managing layout positioning.
+
+---
+
+### **10. CSS - Side Navigation Bar**
+
+**Question:**
+Create a fixed side navigation bar using CSS. Add links for *About Us*, *Departments*, *Vision and Mission*, and *Contact Us*. Use a div with the class `sidenav` for the sidebar and another div `main` for content. Set the sidebar width to 160px, full height, and background color green. Fix its position on the left side of the screen. Style the links as block elements with white text, padding, and no text decoration. Change text color to red when hovered. Adjust the main content area with left margin equal to the sidebar width.
+**Aim:**
+To design a fixed side navigation bar using CSS layout and positioning techniques for effective page navigation.
+
+---

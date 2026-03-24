@@ -1,0 +1,17 @@
+.container{
+    display: flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction: column;
+
+}
+body{
+    background-color:black;
+    color:white;
+
+}
+*{
+    padding:10px;
+    margin:10px;
+    font-size:22px;
+}

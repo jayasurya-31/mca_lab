@@ -1,0 +1,46 @@
+\renewcommand{\probTitle}{Vowel or Consonant}  %#EDIT2024
+\renewcommand{\probDate}{17-09-2025}  %#EDIT2024
+
+\setlength{\headheight}{14.49998pt}
+\refstepcounter{chapter}
+\chapter*{Problem \thechapter. \probTitle{}}
+\addchaptertoc{\probTitle}{\probDate}
+
+\phantomsection % Create an anchor for the hyperlink
+
+
+
+\begin{center}
+	\begin{tabular}{l r}
+		Date Performed: & \probDate \\ 
+	\end{tabular}
+\end{center}
+\setlength\parindent{0pt}
+
+\textbf{Problem Statement} : Check whether a given alphabet is a vowel or consonant.\\%#EDIT2024
+
+
+\textbf{Algorithm} \\
+\newpage %#EDIT2024 - if required additional space for algorithm
+
+\textbf{Source Code} \\
+\lstinputlisting{experiments/code/vowel.py} %#EDIT2024
+
+
+\textbf{TestLog} \\
+%#EDIT2024
+
+\begin{table}[ht]
+    \centering
+    \begin{tabular}{|p{2cm}|p{5cm}|p{5cm}|p{3cm}|} \hline 
+        \rowcolor{lightgray}
+         TestCase ID&  Input&  Expected Output&  Obtained Expected Output(Yes/No) ?\\ \hline 
+         101&  a & vowel & Yes \\ \hline 
+         102&  b & consonant & Yes \\ \hline 
+         103&  U & vowel & Yes \\ \hline 
+         104&  P & consonant & Yes \\ \hline 
+    \end{tabular}
+    \caption{TestLog}
+    \label{tab:{\probTitle}_label}
+\end{table}
+\textbf{Result}\newline The program correctly identifies vowels and consonants for all test cases. %#EDIT2024

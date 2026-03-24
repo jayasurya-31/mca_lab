@@ -1,0 +1,7 @@
+
+isalnum() 
+
+string s
+
+s.isalnum() > returns a bool value for 1 if only number or alphabets are present
+

@@ -1,0 +1,9 @@
+//Compile
+javac TCPServer.java
+javac TCPClient.java
+
+//*****************run in two DIFFERENT terminal window/tab******
+
+java TCPServer
+
+java TCPClient

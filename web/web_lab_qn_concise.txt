@@ -1,0 +1,74 @@
+
+---
+
+### **1. HTML - Basic Tags**
+
+**Question:** Create a webpage with your name as the title. Add a main heading, an introductory paragraph, ordered and unordered lists, a descriptive list, and an image linking to another site. Apply background and text styling.
+**Aim:** To demonstrate basic HTML tags, lists, links, images, and simple styling.
+
+---
+
+### **2. HTML - Tables**
+
+**Question:** Create a webpage named *fees.html* showing a college fee structure using an HTML table with course details.
+**Aim:** To design and format tabular data using HTML tables.
+
+---
+
+### **3. HTML - Images and Hyperlinks**
+
+**Question:** Create a webpage showing images and short descriptions of at least three Indian festivals. Each image should link to another page opening in a new tab.
+**Aim:** To use images and hyperlinks effectively in a webpage.
+
+---
+
+### **4. HTML - Iframes**
+
+**Question:** Create a webpage with two iframes: one showing a list of items (Fruits, Vegetables, Flowers, Trees) and the other displaying details and images of the selected item.
+**Aim:** To design a webpage using HTML iframes for linked content display.
+
+---
+
+### **5. HTML - Student Registration Form**
+
+**Question:** Create a student registration form using form elements like text boxes, dropdowns, radio buttons, and submit/reset buttons.
+**Aim:** To design and implement an HTML form for collecting student details.
+
+---
+
+### **6. CSS - Internal Style Sheet**
+
+**Question:** Design a biodata webpage using internal CSS with specific styles for headings, background, paragraphs, and borders.
+**Aim:** To apply internal CSS for styling a webpage.
+
+---
+
+### **7. CSS - External Style Sheet**
+
+**Question:** Create a webpage demonstrating different CSS selectors (element, class, ID, etc.) with distinct font colors and backgrounds using an external stylesheet.
+**Aim:** To use external CSS for styling elements through various selectors.
+
+---
+
+### **8. CSS - Striped Table**
+
+**Question:** Create a striped table using CSS. Apply borders, padding, hover effects, and alternating row colors.
+**Aim:** To format and style tables using CSS properties.
+
+---
+
+### **9. CSS - Image Alignment**
+
+**Question:** Create a webpage with a center-aligned image using appropriate CSS properties.
+**Aim:** To align an image to the center of a webpage using CSS.
+
+---
+
+### **10. CSS - Side Navigation Bar**
+
+**Question:** Create a fixed side navigation bar with links like About Us, Departments, Vision & Mission, and Contact Us. Apply background color, padding, and hover effects using CSS.
+**Aim:** To design a fixed side navigation bar using CSS positioning and styling.
+
+---
+
+

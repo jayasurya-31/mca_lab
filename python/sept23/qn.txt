@@ -1,0 +1,11 @@
+qn.txt
+
+1) Check sentence palindrome
+2)Print pyramid pattern 
+    *
+   ***
+  *****
+3) Implement a menu driven program to accept two integers and do a logical operation.Menu should have minimum of 4 logical operations 
+4)Given a list n elements and a key element, print whether the key element is present in the list or not
+5)Given a list n elements, print the count of each element in the list.
+7)Given a list n elements, remove duplicate elements in the list.
